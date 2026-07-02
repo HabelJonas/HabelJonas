@@ -2,6 +2,7 @@
 
 ## About Me
 - 🔭 I’m currently working on an android app called "Even Money" written in Kotlin
+- 🔭 Maintainer of the Sport Timer App -> https://play.google.com/store/apps/details?id=com.hblsoftware.sporttimer&pcampaignid=web_share
 - 🌱 I’m currently learning about android development, dev team leadership and software architecture
 - 📫 How to reach me: via LinkedIn
 
