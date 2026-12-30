@@ -27,6 +27,15 @@ I'm a software developer based in Ulm, Germany, and the person behind **HBL Soft
 | <img src="assets/duecue.svg" width="48" alt="DueCue icon"> | **[DueCue](https://hblsoftware.com/duecue/)**<br>[Google&nbsp;Play](https://play.google.com/store/apps/details?id=com.hblsoftware.duecue) | Subscription tracker with renewal reminders. No account, no bank login, no cloud | Compose, Room, Hilt, WorkManager |
 | <img src="assets/sporttimer.png" width="48" alt="Sport Timer icon"> | **Sport&nbsp;Timer**<br>[Google&nbsp;Play](https://play.google.com/store/apps/details?id=com.hblsoftware.sporttimer) | Interval timer for sports trainers to create and run workout profiles | Compose, Room, Navigation 3 |
 
+## Game
+
+<a href="https://github.com/HabelJonas/HearthAndDominion"><img src="assets/hearth-and-dominion.jpg" alt="Hearth & Dominion title picture: a ship with a burning hearth on board sails towards a dark, snowy island"></a>
+
+**[Hearth & Dominion](https://github.com/HabelJonas/HearthAndDominion)** is an open source, low poly real-time strategy game about a fire that must not go out. You land on a cold island, found a town, feed it, wall it in, and hold it through three winters, against the computer or together with a friend online.
+
+- **Download:** [Windows and Linux](https://github.com/HabelJonas/HearthAndDominion/releases), free, early version
+- **Built with:** Unity 6, C#, URP, UI Toolkit, custom shaders, peer-to-peer networking over UDP, models scripted in Blender with Python
+
 ## Tech Stack
 
 | Area | Technologies |
@@ -44,7 +53,7 @@ I'm a software developer based in Ulm, Germany, and the person behind **HBL Soft
 
 ## Selected Code
 
-Most of my app code is private. These repositories are open:
+Most of my app code is private. Besides Hearth & Dominion, these repositories are open:
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
